@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#f5f7fb">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Try dictation, paste a fictional OPD conversation and review a source-linked consultation note.">
+<title>Rounds — OPD Scribe</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand"><img src="mark.svg" alt="" width="35" height="35">Rounds</div><span class="tagline">OPD Scribe</span>
+<div class="grow"></div><button class="quiet" id="privacy"><i data-i="shield"></i> Fictional cases only</button><span class="vr"></span><button id="help" class="quiet" aria-label="How it works"><i data-i="help"></i><span class="wide">How it works</span></button></div></header>
+<main class="wrap">
+<div class="titlebar">
+<div class="title"><h1>Consultation</h1><span id="sampleTag"></span></div>
+<div class="tools"><button class="btn" id="samples"><i data-i="book"></i>Sample cases<i data-i="down"></i></button><button id="new" class="btn dark"><i data-i="plus"></i>New consultation</button></div>
+</div>
+<div class="grid">
+<section class="panel" id="left">
+<div class="head"><i data-i="chat"></i><h2>Transcript</h2><span class="grow"></span><button class="quiet" id="edit"><i data-i="pen"></i>Edit</button></div>
+<div class="recorder"><button id="mic" class="btn blue"><i data-i="mic"></i>Start dictation</button><div id="wave" aria-hidden="true"></div><label class="lang"><span id="language">हिन्दी (IN)</span><i data-i="down"></i><select id="lang" aria-label="Dictation language"><option value="hi-IN" selected>हिन्दी (IN)</option><option value="en-IN">English (IN)</option></select></label></div>
+<div id="speech" role="status"></div>
+<div id="turns" class="scroll"></div>
+<div class="foot"><button class="quiet action" id="paste"><i data-i="paste"></i>Paste transcript</button><span class="grow"></span><button id="addTurn" class="quiet"><i data-i="plus"></i>Add turn</button></div>
+</section>
+<section class="panel" id="right">
+<div class="head"><i data-i="note"></i><h2>Clinical note</h2><span class="draft" id="draft">Draft</span><div class="grow"></div><div class="seg" role="group" aria-label="Note format"><button aria-pressed="true" id="opd">OPD</button><button aria-pressed="false" id="soap">SOAP</button></div></div>
+<div id="note" class="scroll"></div>
+<div class="foot"><button id="checks" class="quiet"></button><span class="grow"></span><button id="review" class="btn blue"><i data-i="copy"></i>Review &amp; copy</button></div>
+</section>
+</div>
+<footer><i data-i="lock"></i> Notes stay in this tab until you clear or reload it.<span class="grow"></span><button class="quiet" id="research"><i data-i="book"></i>Research &amp; tests</button><button id="guide" class="quiet"><i data-i="key"></i>Shortcuts</button></footer>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog><div id="toast" role="status"></div><div id="print"></div>
+<script type="module" src="app.mjs"></script>
+</body></html>
